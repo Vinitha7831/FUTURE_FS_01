@@ -458,7 +458,7 @@
 
   <script>
     // ── EmailJS Init ──────────────────────────────────────
-    emailjs.init("YOUR_EMAILJS_PUBLIC_KEY");
+    emailjs.init("l8AU3KnQHKPwjS8pc");
 
     // ── Mobile menu ───────────────────────────────────────
     function toggleMenu() {
@@ -500,7 +500,7 @@
       btn.textContent = 'Sending…';
       btn.disabled = true;
 
-      emailjs.sendForm('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', this)
+      emailjs.sendForm('service_2nmm7le', 'template_1emd1dn', this)
         .then(() => {
           status.textContent = '✓ Message sent! I\'ll get back to you soon.';
           status.className = 'form-status success';
